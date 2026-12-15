@@ -1,0 +1,13 @@
+project: savantenvs/OpenRGB
+target: settings
+duration: 1200
+
+cmds:
+  - cmd: /mayhem/fuzz_settings
+    libfuzzer: true
+    timeout: 10
+    max_length: 65536
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/settings/testsuite

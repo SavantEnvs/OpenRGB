@@ -1,0 +1,81 @@
+{
+    "controllers": [
+        {
+            "active_mode": 0,
+            "colors": [
+                255,
+                65280,
+                16711680
+            ],
+            "description": "Selftest",
+            "display_name": "",
+            "flags": 0,
+            "leds": [
+                {
+                    "name": "LED 0"
+                },
+                {
+                    "name": "LED 1"
+                },
+                {
+                    "name": "LED 2"
+                }
+            ],
+            "location": "HID: /dev/test",
+            "modes": [
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 32,
+                    "name": "Direct",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        1122867
+                    ],
+                    "colors_max": 2,
+                    "colors_min": 1,
+                    "direction": 0,
+                    "flags": 65,
+                    "name": "Breathing",
+                    "speed": 4,
+                    "speed_max": 10,
+                    "speed_min": 1
+                }
+            ],
+            "name": "Test Strip",
+            "serial": "SN123",
+            "type": 4,
+            "vendor": "ACME",
+            "version": "2.5",
+            "zones": [
+                {
+                    "display_name": "",
+                    "flags": 0,
+                    "leds_count": 3,
+                    "leds_max": 10,
+                    "leds_min": 1,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Main",
+                    "type": 1
+                }
+            ]
+        }
+    ],
+    "profile_version": 6
+}
