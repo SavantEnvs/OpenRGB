@@ -1,0 +1,13 @@
+project: savantenvs/OpenRGB
+target: govee-lan
+duration: 1200
+
+cmds:
+  - cmd: /mayhem/fuzz_govee_lan
+    libfuzzer: true
+    timeout: 10
+    max_length: 8192
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/govee-lan/testsuite
